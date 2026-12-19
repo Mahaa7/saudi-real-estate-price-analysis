@@ -225,4 +225,6 @@ __marimo__/
 # Raw data (large files, not committed)
 data/raw/
 
-data/clean/
+data/clean/*
+!data/clean/region_growth.csv
+!data/clean/region_year_deals.csv
