@@ -224,3 +224,5 @@ __marimo__/
 
 # Raw data (large files, not committed)
 data/raw/
+
+data/clean/
