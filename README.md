@@ -21,7 +21,7 @@
 
 ## Method
 
-1. **Cleaning (Python / pandas):** merged 25 quarterly files, unified a changed column schema, fixed region name spellings (16 variants down to 13 regions), and converted price and area to numbers.
+1. **Cleaning (Python / pandas):** merged 24 quarterly files (one duplicate file excluded), unified a changed column schema, fixed region name spellings (16 variants down to 13 regions), and converted price and area to numbers.
 2. **Data validation:** checked each file's deal dates against its quarter, which exposed a duplicated file (see limitations).
 3. **Outliers:** deals were **flagged, not deleted** (`is_suspect`) if price per m² < 10 SAR, price = 5,000 SAR, or area <= 0. About 2.7% of deals were flagged and excluded from the metrics.
 4. **Metric:** **median** price per m² (robust to outliers), grouped by region and year.
